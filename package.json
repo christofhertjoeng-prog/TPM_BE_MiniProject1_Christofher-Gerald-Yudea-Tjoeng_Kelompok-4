@@ -1,0 +1,11 @@
+{
+  "name": "gamevault",
+  "version": "1.0.0",
+  "description": "GameVault - Game Backlog Tracker (Mini Project 1 Back End)",
+  "type": "module",
+  "scripts": {
+    "start": "npx live-server"
+  },
+  "author": "Christofher Gerald Yudea Tjoeng",
+  "license": "ISC"
+}

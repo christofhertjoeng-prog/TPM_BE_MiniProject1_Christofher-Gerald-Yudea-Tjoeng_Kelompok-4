@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameVault</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>GameVault🎮</h1>
+    <p>Track the games you play, finish, and plan to play</p>
+  </header>
+
+  <main>
+    <!-- Stats -->
+    <section class="stats">
+      <div class="stat-box">
+        <span id="stat-games">0</span>
+        <p>Total Games</p>
+      </div>
+      <div class="stat-box">
+        <span id="stat-hours">0</span>
+        <p>Total Hours Played</p>
+      </div>
+    </section>
+
+    <!-- Message box (loading / success / error) -->
+    <p id="message" class="message"></p>
+
+    <!-- Form -->
+    <section class="card">
+      <h2 id="form-title">Add New Game</h2>
+
+      <form id="game-form" novalidate>
+        <div class="form-group">
+          <label for="game-title">Game Title</label>
+          <input type="text" id="game-title" placeholder="Example: Valorant" />
+          <small class="error" id="error-title"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="game-platform">Platform</label>
+          <select id="game-platform">
+            <option value="">-- Choose platform --</option>
+            <option value="PC">PC</option>
+            <option value="PlayStation">PlayStation</option>
+            <option value="Xbox">Xbox</option>
+            <option value="Nintendo Switch">Nintendo Switch</option>
+            <option value="Mobile">Mobile</option>
+          </select>
+          <small class="error" id="error-platform"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="game-hours">Hours Played</label>
+          <input type="number" id="game-hours" placeholder="Example: 25" />
+          <small class="error" id="error-hours"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="game-status">Status</label>
+          <select id="game-status">
+            <option value="Bookmarked">Bookmarked</option>
+            <option value="Playing">Playing</option>
+            <option value="Completed">Completed</option>
+            <option value="Cancelled">Cancelled</option>
+          </select>
+        </div>
+
+        <button type="submit" id="submit-btn">Add Game</button>
+      </form>
+    </section>
+
+    <!-- Game list -->
+    <section class="card">
+      <h2>My Game List</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Title</th>
+              <th>Platform</th>
+              <th>Hours</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="game-list"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mini Project 1 - Back End | Christofher Gerald Yudea Tjoeng</p>
+  </footer>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
